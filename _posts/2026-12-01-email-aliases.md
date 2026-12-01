@@ -63,3 +63,4 @@ Anyone can just remove the test after the plus.
 
 ## Epilogue
 Yeah that's it for this blog entry. It was a pretty short and simple one. Nevertheless I hope that I was able to help you make your Internet journey safer.
+<img src="https://counter.kuber.studio/sami155/glassmorphism/count.svg" alt="Profile views" />
