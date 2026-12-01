@@ -1,3 +1,9 @@
+---
+layout: post
+title: "Why you need to use Email-Aliases now!"
+date: 2026-12-01
+---
+
 # Why you need to use Email-Aliases now!
 
 Welcome to my first blog entry. I will start right away.
