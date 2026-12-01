@@ -20,23 +20,21 @@ First of all, you can only protect what is in your hand. You cant change anythin
 And of course, you need to minimize the data you provide.
 
 Things you can do:<br>
-<ol>
-<li> Use a different Password for every Service (duh)
-<li> or Passkeys
-<li> Don't use your full name, if not necessary.
-<li> Use 3rd Party Payment systems instead of saving your credit card info at the website.
-<li> Use Email-Aliases! This is probably the easiest and most effective solution.
-</ol>
+ 1. Use a different Password for every Service (duh)
+ 2. or Passkeys
+ 3. Don't use your full name, if not necessary.
+ 4. Use 3rd Party Payment systems instead of saving your credit card info at the website.
+ 5. Use Email-Aliases! This is probably the easiest and most effective solution.
+
 
 ## What is an Email-Alias?
 In simple terms: Its a new Email-Address which redirects all Emails sent to it, to your preferred Inbox. But without the hassle of opening up a new email account for every address. <br> You can reply from them too!
 
 ## Why use Email-Aliases?
-<ol>
-<li> Its easy to use
-<li> Massively increases privacy and security
-<li> Finito 🎉
-</ol>
+ 1. Its easy to use
+ 2. Massively increases privacy and security
+ 3. Finito 🎉
+
 
 
 Just create a new Email-Alias for a particular service you want to use. <br>
